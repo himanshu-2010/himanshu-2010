@@ -62,6 +62,16 @@
 
 ---
 
+## Portfolio / Digital Workbench
+
+> Terminal-inspired portfolio with an embedded systems / robotics aesthetic. (Offline backup saved locally; source repo merged here.)
+
+- **Live:** [himanshu-port.vercel.app](https://himanshu-port.vercel.app) · [himanshu-2010.github.io](https://himanshu-2010.github.io)
+- **Stack:** Vite + React 19, Framer Motion, vanilla CSS, Space Grotesk / Inter / JetBrains Mono
+- **Highlights:** single-page terminal-style portfolio, engineering-detail project datasheets (`?project=<id>`), sections for projects/skills/gallery/timeline/blog/open-source/achievements/contact, and content driven by `src/data/portfolio.json`.
+
+---
+
 ## Skills & Tools
 
 <div align="center">
